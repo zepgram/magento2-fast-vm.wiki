@@ -1,4 +1,4 @@
-In order to setup magento with an existing database you must complete some steps that are detailed here:
+In order to do a full setup with an existing database you must complete some steps that are detailed here:
 
 1. First ou have to dump the db of your existing project.
 ```
