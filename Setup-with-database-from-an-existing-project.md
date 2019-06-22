@@ -25,6 +25,7 @@ fi
 
 # Execute import sql
 if [ -f /home/vagrant/extra/db-dump-latest.sql.gz ]; then
+	rm -f /home/vagrant/extra/db-dump-latest.sql
 	gunzip /home/vagrant/extra/db-dump-latest.sql.gz
 fi
 if [ -f /home/vagrant/extra/db-dump-latest.sql ]; then
